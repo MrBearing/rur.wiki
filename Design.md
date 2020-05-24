@@ -19,5 +19,9 @@ URSim
 ## コマンドラインパーサ
 [Clap](https://crates.io/crates/clap)
 
-yamlを使用する v.s. deriveマクロを使用するか
+~~yamlを使用する~~ v.s. deriveマクロを使用するか
+
+
+## Dashboard server
+https://s3-eu-west-1.amazonaws.com/ur-support-site/42728/DashCommand.pdf
 
