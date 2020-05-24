@@ -3,8 +3,18 @@
 ## 対象バージョン
 URSim
 
-CB シリーズ
-e シリーズ
+## CB シリーズ
+
+対象バージョン：v3.13
+
+[CBシリーズスクリプトリファレンスv3.13](https://www.universal-robots.com/download/?option=69543#section69281)
+
+## e シリーズ
+
+対象バージョン：v5.8
+
+[eシリーズスクリプトリファレンス](https://s3-eu-west-1.amazonaws.com/ur-support-site/69271/scriptManual.pdf)
+
 
 ## コマンドラインパーサ
 [Clap](https://crates.io/crates/clap)
