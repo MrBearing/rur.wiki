@@ -25,3 +25,13 @@ URSim
 ## Dashboard server
 https://s3-eu-west-1.amazonaws.com/ur-support-site/42728/DashCommand.pdf
 
+
+## インターフェースについて
+
+https://www.universal-robots.com/articles/ur-articles/overview-of-client-interfaces/
+
+https://www.universal-robots.com/articles/ur-articles/remote-control-via-tcpip/
+
+
+
+
